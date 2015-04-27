@@ -8,7 +8,7 @@ The framework contains 75+ cmdlets included in a PowerShell Snapin, the cmdlets 
 
 These are some of the group of cmdlets 
 
-- CRM General Objects (15)
+- ##CRM General Objects (15)##
 * Get-AssemblyVersion
 * Get-EntityCollection
 * Get-CRMEntity
@@ -26,7 +26,7 @@ These are some of the group of cmdlets
 * ConvertTo-Guid
 
 
-- CRM Core Objects (14)
+- ##CRM Core Objects (14)##
 * Add-NoteAttachment
 * Convert-Lead
 * ConvertTo-DateTime
@@ -42,11 +42,11 @@ These are some of the group of cmdlets
 * Update-StatusAndState
 * Update-ActivityStatusAndState
 
-- Audit (2)
+- ##Audit (2)##
 * Enable-AuditForEntity
 * Enable-AuditForOrganization
 
-- Entity Connections (9)
+- ##Entity Connections (9)##
 * Associate-EntityConnectionRole
 * Find-AssociatedEntityConnectionRole
 * Get-AssociatedEntityConnectionRole
@@ -57,7 +57,7 @@ These are some of the group of cmdlets
 * Query-EntityConnections
 * Query-EntityConnectionRoles
 
-- CRM Search (7)
+- ##CRM Search (7)##
 * ConverFrom-FetchXMLToQueryExpression
 * ConvertFrom-QueryExpressionToFetchXML
 * Search-EntityFull
@@ -66,14 +66,14 @@ These are some of the group of cmdlets
 * Search-QueryExpression
 * Search-QueryByAttribute
 
-- CRM SharePoint Integration (5)
+- ##CRM SharePoint Integration (5)##
 * Get-SPSite
 * Get-SPLocation
 * New-SPLocationRecord
 * Remove-DocumentManagement
 * Enable-DocumentManagement
 
-- CRM Solutions (8)
+- ##CRM Solutions (8)##
 * Export-AllWebResources
 * Export-Solution
 * Export-WebResource
@@ -83,7 +83,7 @@ These are some of the group of cmdlets
 * Remove-Publisher
 * Remove-Solution
 
-- CRM Teams/Queues (7)
+- ##CRM Teams/Queues (7)##
 * Add-Queue
 * Add-Team
 * Add-ActivityToQueue
@@ -92,7 +92,7 @@ These are some of the group of cmdlets
 * Set-TeamAssignToFieldSecurityProfile
 * Set-TeamAssignToUser
 
-- CRM Users (7)
+- ##CRM Users (7)##
 * Add-User
 * Get-User
 * Get-UserAccessMembership
@@ -101,7 +101,7 @@ These are some of the group of cmdlets
 * Set-UserAssignSecurityRole
 * Set-UserAssignSecurityRoleAndFieldSecurityProfile
 
-- CRM Workflows (4)
+- ##CRM Workflows (4)##
 * Get-Workflow
 * Invoke-BulkWorkflowProcess
 * Invoke-Workflow
@@ -110,16 +110,19 @@ These are some of the group of cmdlets
 More cmdlets in the near future
 - Execute Multiple
 - Marketing and Campaign cmdlets
-Sample Scripts
+
+###Sample Scripts###
 
 The framework will contain a download file with the sample scripts and how to use the scripts to automate the available task.
 
 The scripts do not require to install the framework in your server every script can execute these scripts from your workstation, most of the scripts will apply to the Online and On-premises, except for cmdlets related to User creation, those cmdlets will be available only for OnPrem
 
-Framework Installation
+###Framework Installation###
 
 The framework will have an installation script that will help you install the core assembly and the related CRM SDK required assemblies, please take a look at the documentation page for more details
 [CRMBuzzPowerTools Installation](http://www.crmbuzz.co/crmbuzzpowertoolsmoduleinstallation/)
-Source Code
+
+
+###Source Code###
 
 I will be including the Source Code and want to do a clean up before making it available, more details coming soon
