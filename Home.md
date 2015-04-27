@@ -119,7 +119,7 @@ The scripts do not require to install the framework in your server every script 
 Framework Installation
 
 The framework will have an installation script that will help you install the core assembly and the related CRM SDK required assemblies, please take a look at the documentation page for more details
-http://www.crmbuzz.co/crmbuzzpowertoolsmoduleinstallation/
+[CRMBuzzPowerTools Installation](http://www.crmbuzz.co/crmbuzzpowertoolsmoduleinstallation/)
 Source Code
 
 I will be including the Source Code and want to do a clean up before making it available, more details coming soon
