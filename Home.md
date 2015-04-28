@@ -33,7 +33,7 @@ These are some of the group of cmdlets
 * Get-EntityReferenceByName
 * Get-NoteAttachments
 * Merger-CALRecords
-* New-OrganizationConnection
+* [New-OrganizationConnection](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 * Assign-Record (Old-Set-Assign)
 * Create-Record (Old Set-Create)
 * Delete-Record (Old Set-Delete)
