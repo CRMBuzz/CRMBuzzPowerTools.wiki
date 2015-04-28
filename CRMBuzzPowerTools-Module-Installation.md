@@ -22,9 +22,11 @@ To install the PSSnapin go to the Wiki Article ***Registering the CRMBuzzPowerTo
 
 ## Related Commands ##
 > List all Modules Available on the PowerShell Session
+
 ` Get-Module -ListAvailable `
 
 > List all Cmdlets for the PSSnapin
+
 ` Get-Command -PSSnapin CRMBuzz.PowerTools.PSSnapin `
 
 
