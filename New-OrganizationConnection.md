@@ -42,8 +42,6 @@ $CRMConn = New-OrganizationConnection -ConnectionString $connString  -Verbose
 ## Example 3 ##
 > Demonstrate how to create a CRM organization connection using a external file that have the connection string
 <pre>
-***
-
 Add-PSSnapin CRMBuzzPowerTools
 [string]$connString = Get-Content "C:\POWERSHELL\FinalSCRIPTS\ConnectionString.txt" -Raw
 $CRMConn = New-OrganizationConnection  -ConnectionString $connString -Verbose
