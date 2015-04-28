@@ -41,7 +41,6 @@ $CRMConn = New-OrganizationConnection -ConnectionString "Url=https://abe2013DEV.
 <pre>
 Add-PSSnapin CRMBuzzPowerTools
 [string]$connString = "Url=https://abe2013DEV.crm.dynamics.com; Username=user@Abe2013DEV.onmicrosoft.com; password=Password; Timeout=00:45:00"
-
 $CRMConn = New-OrganizationConnection -ConnectionString $connString  -Verbose
 </pre>
 
