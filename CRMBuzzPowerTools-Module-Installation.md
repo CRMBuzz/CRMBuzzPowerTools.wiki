@@ -18,7 +18,7 @@ PSSnapin setup instructions will be included in another independent wiki article
 
 > Installing the files under the logged User Documents folder allow to enable the framework on your PowerShell sessions without having to register the assembly
 
-To install the PSSnapin go to the Wiki Article ***Registering the CRMBuzzPowerTools***
+To install the PSSnapin go to the Wiki Article ***[Registering the CRMBuzzPowerTools](http://www.crmbuzz.co/crmbuzzpowertoolsmoduleinstallation/)***
 
 ## Related Commands ##
 > List all Modules Available on the PowerShell Session
