@@ -17,6 +17,12 @@ New-OrganizationConnection -ConnectionString <String>  [<CommonParameters>]
 ## Related Commands ##
 > This cmdlet is the basis for all other CRM connections
 
+## Parameters ##
+| Name  | Type | Description | Required? | Pipeline Input | Default Value |
+| ------------- | ------------- | --------------- | --------| -------- | ------ |
+| ConnectionString  | String  | Connection information URL, UserName, Password, TimeOut | True | False | |
+
+
 
 ## Returns ##
 > Returns an OrganizationService object
