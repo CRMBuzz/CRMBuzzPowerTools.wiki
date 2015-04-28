@@ -1,4 +1,4 @@
-Welcome to the CRMBuzzPowerTools wiki!
+#Welcome to the CRMBuzzPowerTools wiki!#
 
 The administration and configuration task you can automate using PowerShell scripts, automate user creation, assign teams, queues, security roles, field level security reusing PowerShell scripts
 
@@ -8,7 +8,7 @@ The framework contains 75+ cmdlets included in a PowerShell Snapin, the cmdlets 
 
 These are some of the group of cmdlets 
 
-- ##CRM General Objects (15)##
+##CRM General Objects (15)##
 * Get-AssemblyVersion
 * Get-EntityCollection
 * Get-CRMEntity
@@ -26,7 +26,7 @@ These are some of the group of cmdlets
 * ConvertTo-Guid
 
 
-- ##CRM Core Objects (14)##
+##CRM Core Objects (14)##
 * Add-NoteAttachment
 * Convert-Lead
 * ConvertTo-DateTime
@@ -42,11 +42,11 @@ These are some of the group of cmdlets
 * Update-StatusAndState
 * Update-ActivityStatusAndState
 
-- ##Audit (2)##
+##Audit (2)##
 * Enable-AuditForEntity
 * Enable-AuditForOrganization
 
-- ##Entity Connections (9)##
+##Entity Connections (9)##
 * Associate-EntityConnectionRole
 * Find-AssociatedEntityConnectionRole
 * Get-AssociatedEntityConnectionRole
@@ -57,7 +57,7 @@ These are some of the group of cmdlets
 * Query-EntityConnections
 * Query-EntityConnectionRoles
 
-- ##CRM Search (7)##
+##CRM Search (7)##
 * ConverFrom-FetchXMLToQueryExpression
 * ConvertFrom-QueryExpressionToFetchXML
 * Search-EntityFull
@@ -66,14 +66,14 @@ These are some of the group of cmdlets
 * Search-QueryExpression
 * Search-QueryByAttribute
 
-- ##CRM SharePoint Integration (5)##
+##CRM SharePoint Integration (5)##
 * Get-SPSite
 * Get-SPLocation
 * New-SPLocationRecord
 * Remove-DocumentManagement
 * Enable-DocumentManagement
 
-- ##CRM Solutions (8)##
+##CRM Solutions (8)##
 * Export-AllWebResources
 * Export-Solution
 * Export-WebResource
@@ -83,7 +83,7 @@ These are some of the group of cmdlets
 * Remove-Publisher
 * Remove-Solution
 
-- ##CRM Teams/Queues (7)##
+##CRM Teams/Queues (7)##
 * Add-Queue
 * Add-Team
 * Add-ActivityToQueue
@@ -92,7 +92,7 @@ These are some of the group of cmdlets
 * Set-TeamAssignToFieldSecurityProfile
 * Set-TeamAssignToUser
 
-- ##CRM Users (7)##
+##CRM Users (7)##
 * Add-User
 * Get-User
 * Get-UserAccessMembership
@@ -101,7 +101,7 @@ These are some of the group of cmdlets
 * Set-UserAssignSecurityRole
 * Set-UserAssignSecurityRoleAndFieldSecurityProfile
 
-- ##CRM Workflows (4)##
+##CRM Workflows (4)##
 * Get-Workflow
 * Invoke-BulkWorkflowProcess
 * Invoke-Workflow
