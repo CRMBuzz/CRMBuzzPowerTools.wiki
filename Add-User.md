@@ -40,6 +40,7 @@
 
 ## Example 1 ##
 > Demonstrate how to Add a User passing all values as string 
+
 <pre>
 Add-PSSnapin CRMBuzzPowerTools
 [string]$connString = Get-Content "C:\POWERSHELL\FinalSCRIPTS\ConnectionString.txt" -Raw
