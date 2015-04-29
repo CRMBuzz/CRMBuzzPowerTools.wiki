@@ -12,7 +12,7 @@
 
 
 ## Related Commands ##
-> New-OrganizationConnection
+> [New-OrganizationConnection] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 > 
 > Add-User
 > 
