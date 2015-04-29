@@ -22,7 +22,7 @@ These are some of the group of cmdlets
 * Set-OptionSetValue
 * Set-EntityReference
 * Write-ToFile
-* New-Guid
+* [New-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-Guid)
 * [ConvertTo-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-Guid)
 
 
