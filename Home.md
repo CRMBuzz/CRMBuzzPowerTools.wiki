@@ -9,7 +9,7 @@ The framework contains 75+ cmdlets included in a PowerShell Snapin, the cmdlets 
 These are some of the group of cmdlets 
 
 ##CRM General Objects (15)##
-* Get-AssemblyVersion
+* [Get-AssemblyVersion] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-AssemblyVersion)
 * Get-EntityCollection
 * Get-CRMEntity
 * Get-ActivityParty
