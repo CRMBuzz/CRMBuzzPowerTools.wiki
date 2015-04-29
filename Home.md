@@ -30,7 +30,7 @@ These are some of the group of cmdlets
 * [New-OrganizationConnection](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 * Add-NoteAttachment
 * Convert-Lead
-* ConvertTo-DateTime
+* [ConvertTo-DateTime] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-DateTime)
 * Get-EntityReferenceByName
 * Get-NoteAttachments
 * Merger-CALRecords
