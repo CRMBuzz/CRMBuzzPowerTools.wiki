@@ -18,7 +18,7 @@
 ## Related Commands ##
 > [New-OrganizationConnection] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 > 
-> Add-User
+> [Add-User] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Add-User)
 > 
 > Get-User
 > 
