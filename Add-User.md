@@ -49,6 +49,7 @@ Add-User -OrganizationService $CRMConn -DomainName "MyDOmain\ASaldana" -FirstNam
 
 ## Example 2 ##
 > Demonstrate how to Add a User using String Variables
+
 <pre>
 Add-PSSnapin CRMBuzzPowerTools
 [string]$connString = Get-Content "C:\POWERSHELL\FinalSCRIPTS\ConnectionString.txt" -Raw
