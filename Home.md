@@ -27,13 +27,13 @@ These are some of the group of cmdlets
 
 
 ##CRM Core Objects (14)##
+* [New-OrganizationConnection](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 * Add-NoteAttachment
 * Convert-Lead
 * ConvertTo-DateTime
 * Get-EntityReferenceByName
 * Get-NoteAttachments
 * Merger-CALRecords
-* [New-OrganizationConnection](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 * Assign-Record (Old-Set-Assign)
 * Create-Record (Old Set-Create)
 * Delete-Record (Old Set-Delete)
