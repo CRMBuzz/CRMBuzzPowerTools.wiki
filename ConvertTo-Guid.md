@@ -31,7 +31,7 @@ ConvertTo-Guid [[-ConvertToGuid] <string>] [<CommonParameters>]
 
 <pre>
 
-[DateTime]$MyID = ConvertTo-Guid -ConvertoToGuid "64270b77-a771-e411-941e-00155dcfc00d"
+[Guid]$MyID = ConvertTo-Guid -ConvertoToGuid "64270b77-a771-e411-941e-00155dcfc00d"
 
 </pre>
 
