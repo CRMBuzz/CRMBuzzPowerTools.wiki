@@ -93,7 +93,7 @@ These are some of the group of cmdlets
 * Set-TeamAssignToUser
 
 ##CRM Users (7)##
-* Add-User
+* [Add-User] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Add_User)
 * Get-User
 * Get-UserAccessMembership
 * Set-UserApproveEmail
