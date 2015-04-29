@@ -23,7 +23,7 @@ These are some of the group of cmdlets
 * Set-EntityReference
 * Write-ToFile
 * New-Guid
-* ConvertTo-Guid
+* [ConvertTo-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-Guid)
 
 
 ##CRM Core Objects (14)##
