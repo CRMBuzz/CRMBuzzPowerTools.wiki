@@ -12,7 +12,7 @@ ConvertTo-Guid [[-ConvertToGuid] <string>] [<CommonParameters>]
 
 
 ## Related Commands ##
-> ConvertTo-Guid
+> [New-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-Guid)
 
 ## Parameters ##
 | Name  | Type | Description | Required? | Pipeline Input | Default Value |
@@ -27,7 +27,7 @@ ConvertTo-Guid [[-ConvertToGuid] <string>] [<CommonParameters>]
 > Error Return ?
 
 ## Example 1 ##
-> Demostration to Convert a string object to a DateTime Object
+> Demostration to Convert a string object to a Guid Object
 
 <pre>
 
