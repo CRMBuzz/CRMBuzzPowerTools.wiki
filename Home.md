@@ -92,8 +92,9 @@ These are some of the group of cmdlets
 * Set-TeamAssignToFieldSecurityProfile
 * Set-TeamAssignToUser
 
-##CRM Users (7)##
+##CRM Users (8)##
 * [Add-User] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Add_User)
+* [Set-UserManager] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-UserManager)
 * Get-User
 * Get-UserAccessMembership
 * Set-UserApproveEmail
