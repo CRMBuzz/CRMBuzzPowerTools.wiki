@@ -34,11 +34,11 @@ These are some of the group of cmdlets
 * [Get-EntityReferenceByName](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-EntityReferenceByName)
 * Get-NoteAttachments
 * Merger-CALRecords
-* Assign-Record (Old-Set-Assign)
-* Create-Record (Old Set-Create)
-* Delete-Record (Old Set-Delete)
-* Retrieve-Record (Old Set-Retrieve)
-* Update-Record (Old Update-Entity)
+* Assign-Record
+* Create-Record
+* Delete-Record
+* Retrieve-Record
+* Update-Record
 * Update-StatusAndState
 * Update-ActivityStatusAndState
 
