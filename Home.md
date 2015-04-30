@@ -20,7 +20,7 @@ These are some of the group of cmdlets
 * New-OrderExpression
 * New-QueryExpression
 * [Set-OptionSetValue](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-OptionSetValue)
-* Set-EntityReference
+* [Set-EntityReference](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-EntityReference)
 * Write-ToFile
 * [New-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-Guid)
 * [ConvertTo-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-Guid)
