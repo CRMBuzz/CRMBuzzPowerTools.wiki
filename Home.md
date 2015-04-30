@@ -31,7 +31,7 @@ These are some of the group of cmdlets
 * Add-NoteAttachment
 * Convert-Lead
 * [ConvertTo-DateTime] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-DateTime)
-* Get-EntityReferenceByName
+* [Get-EntityReferenceByName](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-EntityReferenceByName)
 * Get-NoteAttachments
 * Merger-CALRecords
 * Assign-Record (Old-Set-Assign)
