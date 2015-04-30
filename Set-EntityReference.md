@@ -12,7 +12,7 @@ Set-EntityReference [-EntityName] <string> [-EntityReferenceID] <string> [-Refer
 
 
 ## Related Commands ##
-> Get-EntityReferenceByName
+> [Get-EntityReferenceByName](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-EntityReferenceByName)
 
 ## Parameters ##
 | Name  | Type | Description | Required? | Pipeline Input | Default Value |
