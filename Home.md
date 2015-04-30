@@ -11,7 +11,7 @@ These are some of the group of cmdlets
 ##CRM General Objects (15)##
 * [Get-AssemblyVersion] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-AssemblyVersion)
 * Get-EntityCollection
-* Get-CRMEntity
+* [Get-CRMEntity] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-CRMEntity)
 * Get-ActivityParty
 * New-ColumnSet
 * New-ConditionExpression
