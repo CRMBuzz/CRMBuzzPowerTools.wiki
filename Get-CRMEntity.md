@@ -59,10 +59,9 @@
 ## Parameters ##
 | Name  | Type | Description | Required? | Pipeline Input | Default Value |
 | :-------------: | :-------------: | --------------- | --------:| --------: | :------: |
-| OrganizationService  | OrganizationService  | Organization Service created when logging to the CRM Server (New-OrganizationConnection) | True | False | |
 | EntityName | String | Entity Name or EntityLogical.Name (lowercase) | True | False | |
-| FindFieldName | String | Searching on this field for the Entity Reference | True | False | |
-| ReferenceValue | String | Reference Value to base the search on that field | True | False | |
+| ObjectType | String | Object type instantiation (Early or Late) binding | True | False | |
+
 
 
 
