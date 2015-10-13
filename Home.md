@@ -19,14 +19,14 @@ These are some of the group of cmdlets
 * New-ConditionExpression
 * New-FilterExpression
 * [New-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-Guid)
-* New-KeyAttributeCollection <- NEW
+* New-KeyAttributeCollection <NEW>
 * New-LinkEntity
 * New-OrderExpression
 * New-QueryExpression
 * [Set-EntityReference](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-EntityReference)
-* Set-EntityReferenceAlternateKey  <- NEW
+* Set-EntityReferenceAlternateKey  <NEW>
 * [Set-OptionSetValue](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-OptionSetValue)
-* Set-RecordImageProfile  <- NEW
+* Set-RecordImageProfile  <NEW>
 * [Write-ToFile](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Write-ToFile)
 
 
@@ -45,18 +45,18 @@ These are some of the group of cmdlets
 * Delete-Record
 * [ConvertTo-DateTime] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-DateTime)
 * [Get-EntityReferenceByName](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-EntityReferenceByName)
-* Get-EntityReferenceByTwoFields  <- NEW
+* Get-EntityReferenceByTwoFields  <NEW>
 * Get-NoteAttachments
 * Merger-CALRecords
 * Retrieve-Record
-* Set-Upsert  <- NEW
+* Set-Upsert  <NEW>
 * Update-ActivityStatusAndState
 * Update-Record
 * Update-StatusAndState
 
 
 ##Audit (3)##
-* Get-AuditDetails  <- NEW
+* Get-AuditDetails  <NEW>
 * Enable-AuditForEntity
 * Enable-AuditForOrganization
 
@@ -72,9 +72,9 @@ These are some of the group of cmdlets
 * Query-EntityConnectionRoles
 
 ##Execute Multiple (3)##
-* Execute-MultipleCreate   <- NEW
-* Execute-MultipleUpdate   <- NEW 
-* Execute-MultipleDelete   <- NEW
+* Execute-MultipleCreate   <NEW>
+* Execute-MultipleUpdate   <NEW>
+* Execute-MultipleDelete   <NEW>
 
 ##CRM Search (7)##
 * ConverFrom-FetchXMLToQueryExpression
@@ -106,9 +106,9 @@ These are some of the group of cmdlets
 * Add-ActivityToQueue
 * Add-Queue
 * Add-Team
-* Add-UserToRecordAccessTeam   <- NEW
+* Add-UserToRecordAccessTeam   <NEW>
 * Assign-QueueItemWorker
-* Remove-UserToRecordAccessTeam  <- NEW
+* Remove-UserToRecordAccessTeam  <NEW>
 * Set-QueueEmail
 * Set-TeamAssignRole
 * Set-TeamAssignToFieldSecurityProfile
@@ -117,19 +117,19 @@ These are some of the group of cmdlets
 ##CRM Users (9)##
 * [Add-User] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Add_User)
 * Get-User
-* Get-UserAccessMembership  <- NEW
+* Get-UserAccessMembership  <NEW>
 * Remove-AssignedRoleAndFieldSecurityProfile
 * Set-UserApproveEmail
 * [Set-UserAssignManager] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-UserManager)
 * Set-UserAssignRole
 * Set-UserAssignRoleAndFieldProfile
-* Update-UserAccessMode  <- NEW
+* Update-UserAccessMode  <NEW>
 
 ##CRM Workflows (4)##
 * Get-Workflow
 * Invoke-BulkWorkflowProcess
 * Invoke-Workflow
-* New-BulkDeleteWorkflow
+* New-BulkDeleteWorkflow <NEW>
 
 ##Other functions (4)##
 * Add-AssemblyToGAC
