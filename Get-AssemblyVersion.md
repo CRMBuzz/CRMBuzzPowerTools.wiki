@@ -35,12 +35,12 @@ Get-AssemblyVersion -Verbose
  VERBOSE: ==============================================================================
  VERBOSE: Title............: CRMBuzz.PowerTools.PSSnapin
  VERBOSE: ProductName......: CRMBuzz.PowerTools.PSSnapin
- VERBOSE: Copyright........: Abraham Saldana Copyright © AbeSaldana 2014
+ VERBOSE: Copyright........: Abraham Saldana Copyright © AbeSaldana 2015
  VERBOSE: Company..........: Abraham Saldana
  VERBOSE: 
- VERBOSE: PSSnaping Version: 2.0.0.10
+ VERBOSE: PSSnaping Version: 2.0.0.15
  VERBOSE: ==============================================================================
- 2.0.0.10
+ 2.0.0.15
  VERBOSE: 
  VERBOSE: 
 </pre>
