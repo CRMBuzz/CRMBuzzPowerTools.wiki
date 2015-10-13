@@ -4,45 +4,59 @@ The administration and configuration task you can automate using PowerShell scri
 
 The idea for the framework is to allow the administrator to have an automation option for the manual configuration and administration task using the flexibility of PowerShell and the extensions on the CRM SDK
 
-The framework contains 75+ cmdlets included in a PowerShell Snapin, the cmdlets are extensions of .Net framework and CRM SDK objects you will be able to manipulate with ease. 
+The framework contains 96+ cmdlets included in a PowerShell Snapin, the cmdlets are extensions of .Net framework and CRM SDK objects you will be able to manipulate with ease. 
 
 These are some of the group of cmdlets 
 
-##CRM General Objects (15)##
-* [Get-AssemblyVersion] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-AssemblyVersion)
-* Get-EntityCollection
-* [Get-CRMEntity] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-CRMEntity)
+##CRM General Objects (19)##
+* ConvertTo-DateTime
+* [ConvertTo-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-Guid)
 * Get-ActivityParty
+* [Get-AssemblyVersion] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-AssemblyVersion) 2.0.0.15
+* [Get-CRMEntity] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-CRMEntity)
+* Get-EntityCollection
 * New-ColumnSet
 * New-ConditionExpression
 * New-FilterExpression
+* [New-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-Guid)
+* New-KeyAttributeCollection
 * New-LinkEntity
 * New-OrderExpression
 * New-QueryExpression
-* [Set-OptionSetValue](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-OptionSetValue)
 * [Set-EntityReference](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-EntityReference)
+* Set-EntityReferenceAlternateKey
+* [Set-OptionSetValue](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-OptionSetValue)
+* Set-RecordImageProfile
 * [Write-ToFile](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Write-ToFile)
-* [New-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-Guid)
-* [ConvertTo-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-Guid)
 
 
-##CRM Core Objects (14)##
+##Business Management (3)##
+* Close Case
+* Lose Opportunity
+* Won Opportunity
+
+
+##CRM Core Objects (15)##
 * [New-OrganizationConnection](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/New-OrganizationConnection)
 * Add-NoteAttachment
-* Convert-Lead
-* [ConvertTo-DateTime] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-DateTime)
-* [Get-EntityReferenceByName](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-EntityReferenceByName)
-* Get-NoteAttachments
-* Merger-CALRecords
 * Assign-Record
+* Convert-Lead
 * Create-Record
 * Delete-Record
+* [ConvertTo-DateTime] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-DateTime)
+* [Get-EntityReferenceByName](https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-EntityReferenceByName)
+* Get-EntityReferenceByTwoFields
+* Get-NoteAttachments
+* Merger-CALRecords
 * Retrieve-Record
+* Set-Upsert
+* Update-ActivityStatusAndState
 * Update-Record
 * Update-StatusAndState
-* Update-ActivityStatusAndState
 
-##Audit (2)##
+
+##Audit (3)##
+* Get-AuditDetails
 * Enable-AuditForEntity
 * Enable-AuditForOrganization
 
@@ -56,6 +70,11 @@ These are some of the group of cmdlets
 * New-ReciprocalEntityConnectionRole
 * Query-EntityConnections
 * Query-EntityConnectionRoles
+
+##Execute Multiple (3)##
+* Execute-MultipleCreate
+* Execute-MultipleUpdate
+* Execute-MultipleDelete
 
 ##CRM Search (7)##
 * ConverFrom-FetchXMLToQueryExpression
@@ -84,23 +103,27 @@ These are some of the group of cmdlets
 * Remove-Solution
 
 ##CRM Teams/Queues (7)##
+* Add-ActivityToQueue
 * Add-Queue
 * Add-Team
-* Add-ActivityToQueue
+* Add-UserToRecordAccessTeam
 * Assign-QueueItemWorker
+* Remove-UserToRecordAccessTeam
+* Set-QueueEmail
 * Set-TeamAssignRole
 * Set-TeamAssignToFieldSecurityProfile
-* Set-TeamAssignToUser
+* Set-TeamAssignUser
 
-##CRM Users (8)##
+##CRM Users (9)##
 * [Add-User] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Add_User)
-* [Set-UserManager] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-UserManager)
 * Get-User
 * Get-UserAccessMembership
-* Set-UserApproveEmail
 * Remove-AssignedRoleAndFieldSecurityProfile
-* Set-UserAssignSecurityRole
-* Set-UserAssignSecurityRoleAndFieldSecurityProfile
+* Set-UserApproveEmail
+* [Set-UserAssignManager] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Set-UserManager)
+* Set-UserAssignRole
+* Set-UserAssignRoleAndFieldProfile
+* Update-UserAccessMode
 
 ##CRM Workflows (4)##
 * Get-Workflow
@@ -108,9 +131,13 @@ These are some of the group of cmdlets
 * Invoke-Workflow
 * New-BulkDeleteWorkflow
 
-More cmdlets in the near future
-- Execute Multiple
-- Marketing and Campaign cmdlets
+##Other functions (4)##
+* Add-AssemblyToGAC
+* Add-SampleData
+* Remove-SampleData
+* Send-MailMessage (SMTP Configuration)
+
+
 
 ###Sample Scripts###
 
