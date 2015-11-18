@@ -9,7 +9,7 @@ The framework contains 96+ cmdlets included in a PowerShell Snapin, the cmdlets 
 These are some of the group of cmdlets 
 
 ##CRM General Objects (19)##
-* ConvertTo-DateTime
+* [ConvertTo-DateTime] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-DateTime)
 * [ConvertTo-Guid] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/ConvertTo-Guid)
 * Get-ActivityParty
 * [Get-AssemblyVersion] (https://github.com/CRMBuzz/CRMBuzzPowerTools/wiki/Get-AssemblyVersion) 2.0.0.15
