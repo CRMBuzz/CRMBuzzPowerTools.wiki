@@ -54,6 +54,27 @@ The following table lists the activity party types that are supported for each a
 | | RequiredAttendee | Appointment.RequiredAttendees |
 | CampaignActivity | Partner | CampaignActivity.Partners |
 | | Sender | CampaignActivity.From |
+| CampaignResponse | Customer | CampaignResponse.Customer |
+| | Partner | CampaignResponse.Partner |
+| | From | CampaignResponse.From |
+| Email | BccRecepient | Email.Bcc |
+| | CcRecepient | Email.Cc |
+| | Sender | Email.Sender |
+| | ToRecepient | Email.To |
+| Fax | Sender | Fax.To|
+| | ToRecepient | Fax.To |
+| Letter | BccRecepient | Letter.Bcc |
+| | Sender | Letter.Sender |
+| | ToRecepient | Letter.To |
+| PhoneCall | Sender | PhoneCall.From |
+| | ToRecepient | PhoneCall.To |
+| RecurringAppointmentMaster | OptionalAttendee | RecurringAppointmentMaster.OptionalAttendees |
+| | Organizer | RecurringAppointmentMaster.Organizer |
+| | RequiredAttendee | RecurringAppointmentMaster.RequiredAttendee |
+| ServiceAppointment | Customer | ServiceAppointment.Customers |
+| | Resource | ServiceAppointment.Resource |
+
+
 
 ## Returns ##
 > Returns an ActivityParty object
@@ -67,8 +88,9 @@ The following table lists the activity party types that are supported for each a
 
 <pre>
 
-#### Sample Code Here
+
 
 </pre>
+
 
 
