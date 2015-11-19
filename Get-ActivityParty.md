@@ -63,13 +63,12 @@ The following table lists the activity party types that are supported for each a
 
 
 ## Example 1##
->  Demostration hot to create an early binding entity and update the values
+>  Demostration hot to create an Activity Party Object
 
 <pre>
 
 #### Sample Code Here
 
 </pre>
-
 
 
